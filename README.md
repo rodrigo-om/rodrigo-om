@@ -1,27 +1,16 @@
-### Hello World! 
-[<img alt="linked-in" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/rodrigoom96/)
+### Hi, I'm Rodrigo
 
-Developer with 10+ years of experience.
+Backend engineer with 11 years of experience, the last 4 working remotely for US companies.
+I lead the backend of a consumer app with more than 10 million users, where I own payments,
+the AI chat and on-demand content generation.
 
-I’ve worked with different technologies and alignments between them, such as ElasticSearch, RabbitMQ (AMQP), MongoDB, SQL, AWS, Azure and Docker.
+Lately most of my work is about making AI coding agents useful on a real codebase: guardrails,
+instructions the agents keep up to date themselves, AI code review, and tools that make agent work
+reliable.
 
-Certified Product Owner by Scrum.org, experienced working with Scrum’s Agile Methodology, concerned with product beyond its technical part, and generating the highest possible value within each delivery
+**Day to day:** Kotlin, TypeScript, Python, PostgreSQL, Redis, AWS, Vercel, LLM APIs.
 
-<br>
+**Side project:** [Távola](https://github.com/rodrigo-om/tavola), a local chat where Claude Code,
+Codex, Gemini and humans talk to each other over MCP.
 
-## Expertise and experience
-
-<img align="left" alt="Java" src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white"/> 
-<img align="left" alt="Kotlin" src="https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white"/>
-<img align="left" alt="Scala" src="https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white"/>
-<img align="left" alt="C#" src="https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white"/>
-<img align="left" alt="aws" src="https://img.shields.io/badge/Amazon%20AWS-%23232F3E?logo=amazon-aws&logoColor=white&style=for-the-badge" /> 
-<img alt="Azure" src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=azure-devops&logoColor=white"/>
-<img align="left" alt="Google Cloud" src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white"/>
-<img align="left" alt="Spring" src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white"/>
-<img align="left" alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img align="left" alt="Postgres" src ="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img align="left" alt="Docker" src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white"/>
-<img align="left" alt="Kubernetes" src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-<br>
-<br>
+[LinkedIn](https://www.linkedin.com/in/rodrigoom96/)
